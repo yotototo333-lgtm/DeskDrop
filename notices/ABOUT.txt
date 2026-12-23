@@ -1,0 +1,13 @@
+DeskDrop 0.10.6 RC • Third-party acknowledgments
+
+DeskDrop's own code is proprietary. Third-party terms remain independent.
+THIRD_PARTY.txt includes build tools and upstream license collections.
+An upstream notice does not necessarily indicate a bundled binary.
+CRYPTO.txt covers TweetNaCl.js, PyNaCl, libsodium, cffi and pycparser.
+Tcl and Tk 9.0.4, TkDND 2.10.3 and OpenSSL 3.5.7 have separate notices.
+OpenSSL is provided under Apache-2.0 by the OpenSSL Project authors.
+This software is based in part on the work of the Independent JPEG Group.
+LibTomMath is public domain (https://github.com/libtom/libtommath/blob/develop/LICENSE).
+zlib by Jean-loup Gailly and Mark Adler (https://zlib.net/zlib_license.html).
+HEIF decoding is handled by Safari or Windows. No HEVC codec is supplied here.
+
